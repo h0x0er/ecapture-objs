@@ -98,9 +98,9 @@ jobs:
         run: |
 
           make -f ../Makefile clean
-          make -f ../Makefile env
+          DEBUG=1 make -f ../Makefile env
 
-          make -f ../Makefile build-custom
+          DEBUG=1 make -f ../Makefile build-custom
 
           ls -lah assets
 
@@ -109,9 +109,9 @@ jobs:
         run: |
 
           make -f ../Makefile clean
-          make -f ../Makefile env
+          DEBUG=1 make -f ../Makefile env
 
-          CROSS_ARCH=arm64 make -f ../Makefile build-custom
+          DEBUG=1 CROSS_ARCH=arm64 make -f ../Makefile build-custom
 
           ls -lah assets
 
